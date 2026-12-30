@@ -13,5 +13,5 @@ checks:
     run: sh ci/lint.sh
 
   build:                                 # demoSite built with the theme (Hugo extended: the theme's SCSS)
-    image: hugomods/hugo:debian-node-lts-0.165.0@sha256:eef6a12572c8cf3fea72fb034606f3e6a0821368682139378608eabc94e67c87
+    image: node:26.15.1-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be
     run: sh ci/build.sh

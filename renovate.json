@@ -15,6 +15,16 @@
         "eslint"
       ],
       "allowedVersions": "<9"
+    },
+    {
+      "description": "Hugo stays below 0.170 in the build check (ci/hugo.sh): the theme compiles its styles with libsass (layouts/partials/head.html, as upstream mirus-ua/hugo-theme-re-terminal still has it), and Hugo 0.170.0 removed libsass (`css.Sass: the libsass transpiler was removed`). Remove this rule when the theme moves to Dart Sass.",
+      "matchDatasources": [
+        "github-releases"
+      ],
+      "matchPackageNames": [
+        "gohugoio/hugo"
+      ],
+      "allowedVersions": "<0.170.0"
     }
   ]
 }
