@@ -32,6 +32,8 @@ So, welcome aboard! I'm excited to have you join us on this journey as we shape 
 
 ### ⚠️ The theme needs at least Hugo **Extended** v0.128.0.
 
+### ⚠️ It does not build with Hugo v0.170.0 or newer: the styles compile with libsass, which Hugo removed in v0.170.0. Use v0.169.x until the theme moves to Dart Sass.
+
 re-Terminal before v2.1.0 may work with versions of HUGO less than v0.128.0 below to v0.90.0 if you change the min version manually in mod files, but I didn't test it
 
 ---
