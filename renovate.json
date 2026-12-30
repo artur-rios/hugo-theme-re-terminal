@@ -1,0 +1,20 @@
+{
+  "extends": [
+    "local>artur-rios/yggdrasil//renovate/default"
+  ],
+  "baseBranchPatterns": [
+    "main"
+  ],
+  "packageRules": [
+    {
+      "description": "The lint configuration is eslint-config-airbnb (.eslintrc.yml), whose latest release (19.0.4) supports ESLint 7 and 8 only, and ESLint 9 and later no longer read .eslintrc files. Hold ESLint below 9 until the configuration moves to a flat config without airbnb, which is a change to the lint rules, not a version bump.",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "eslint"
+      ],
+      "allowedVersions": "<9"
+    }
+  ]
+}
